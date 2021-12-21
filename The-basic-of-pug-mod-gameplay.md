@@ -74,11 +74,11 @@ Overtime consists in rounds to determine a winner, until rounds difference is re
 When some team win more rounds than opposite, the match will end.
 
 ***
-### End
+### 8. End
 In this state the server is preparing the vote map session to advance to next map automatically.  
 With this players can see what is their scores, or exit the server.
 
 ***
-### Voting Next Map
+### 9. Voting Next Map
 When server reach this state, will start a vote map to players choose what will be next map to play.  
 The vote map begins only when the number of required players get reached to advanced to next map.
