@@ -2,10 +2,10 @@
 The **admin.rc** is used to set admin privileges using AMX Mod X Flags.  
 That can be found at `addons\amxmodx\configs\pug` folder, and have that format:
 
-`Admin
-{
-  "STEAM_X:X:XXXX"  "abcdefghijklmnopqrstuv"
-  "STEAM_X:X:XXXX"  "abcdefghijklmnopqrstuv"
+`Admin  
+{  
+  "STEAM_X:X:XXXX"  "abcdefghijklmnopqrstuv"   
+  "STEAM_X:X:XXXX"  "abcdefghijklmnopqrstuv"   
 }`
 
 The first column is admin **SteamID**, the second is flags.  
