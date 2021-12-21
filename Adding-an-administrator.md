@@ -11,7 +11,7 @@ Admin
 ```
 
 The first column is admin **SteamID**, the second is flags.  
-For now mods only support add admin using SteamID. If you plan to use other methods, you can tell to us.  
+For now, mod only support add admin using **SteamID**. If you plan to use other methods, you can tell to us.  
 
 The admin flags are:
 
