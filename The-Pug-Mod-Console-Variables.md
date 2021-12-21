@@ -27,3 +27,11 @@ The Pug Mod has some console variables to control what mod does in some commands
 | pug_vote_percent | 0.7 | Vote percent to execute actions |
 | pug_vote_kick_ban_time | 30 | Minutes to temporary ban if player has vote kicked (0 to disable) |
 | pug_vote_timeout_time | 60 | Seconds to pause round when timeout is running |
+| pug_cfg_pugmod | pugmod.rc | Config executed for pugmod cvars |
+| pug_cfg_warmup | warmup.rc | Used at warmup session in pug mod |
+| pug_cfg_start | start.rc | Executed when vote session starts |
+| pug_cfg_1st | esl.rc | Used when the match begin (Live config) |
+| pug_cfg_halftime | halftime.rc | Used at half-time session |
+| pug_cfg_2nd | esl.rc | Used when the match begin (Live config) |
+| pug_cfg_overtime | esl-ot.rc | Used at Overtime session |
+| pug_cfg_end | end.rc | Executed when the match ends |
