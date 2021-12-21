@@ -18,11 +18,30 @@ The rules of warmup are:
 
 ***
 ### 2. Picking Teams Session
-When all players are ready the server starts a vote session for team assign methods that are
+When all players are ready the server starts a vote session for team assign methods that are:
 
-* Captains Pick: The server choose two players to be captains of each team automatically: Terrorists and Counter-Terrorists
+* Captains Pick:  
+The server choose two players to be captains of each team automatically: Terrorists and Counter-Terrorists.  
 That players will spawn into their teams, and start picking players for each team until reach minimum players required to start.
+If any captain left the server, the server will choose a new captain automatically to starting picking the players again.  
+Finally, the server will jump to next state.
 
+* Random Sorted
+The players are set in each teams automatically, and server will jump to next state.
+
+* None
+The server will jump to next state without touch in teams sides.
+
+* Skill Balanced
+The server will set players in each team according their kills in warm-up rounds, balancing teams automatically.  
+After this, server jump to next state.
+
+* Swap Teams
+The server will only swap teams sides and jump to next state.
+
+* Knife Round
+The server will start a Knife Round to determine the winner team that will pick the starting side TR or CT.  
+After this, server will jump to next state.
 
 ***
 ### LO3
