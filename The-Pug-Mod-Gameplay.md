@@ -44,19 +44,30 @@ The server will start a Knife Round to determine the winner team that will pick 
 After this, server will jump to next state.
 
 ***
-### LO3
+### 3. Live on three restarts (LO3)
+The server executes 3 restarts before get live. That sorts team spawns automatically.  
+That state executes when first half, second half and overtime half starts.
 
 ***
-### First Half
+### 4. First Half
+The match is live, when the numbers of rounds is reached, the server will jump to half time.
+The number of rounds in first half will be always the numbers of total rounds divided by 2, example:
+If **pug_play_rounds** is 30, the number of rounds in first half will be 15.  
+After this, the server will jump to half time state.
 
 ***
-### Half Time
+### 5. Half Time
+Is executed when teams is close to switching sides.  
+After teams switch sides, the pug will determine if has the minimum number of player required to continue match.  
+If has less than required, the mod will wait the required enter in server to continue match.  
+After this, the server will jump to next state.
 
 ***
-### Second Half
+### 6. Second Half
+
 
 ***
-### Overtime
+### 7. Overtime
 
 ***
 ### End
