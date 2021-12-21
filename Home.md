@@ -1,5 +1,3 @@
-### The CS Pug Mod
+### The CS 1.6 Pug Mod
 
-_This page contains a lot of information about CS Pug Mod and it's features._
-
-**Choose the topic and read about it!**
+This mod has created to make Counter-Strike match more automated, organized, modular and competitive. It was created with the idea that admins would no longer be needed to control and organize online matches.
