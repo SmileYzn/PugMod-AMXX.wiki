@@ -59,11 +59,10 @@ The Administrator of server can run some commands in chat to execute some action
 !map  
 `<map> - Change the map`
 
+!msg  
+`<text> - Send a chat message to all players in server`
+
+!rcon  
+`<command> - Send a rcon command directly to server console`  
 
 Some actions will respect admin immunity flag.  
-
-!msg	
-<text> - Send a chat message to all players
-
-!rcon	
-<command> - Send a rcon command to server
