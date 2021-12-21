@@ -52,7 +52,7 @@ That state executes when first half, second half and overtime half starts.
 ### 4. First Half
 The match is live, when the numbers of rounds is reached, the server will jump to half time.
 The number of rounds in first half will be always the numbers of total rounds divided by 2, example:
-If **pug_play_rounds** is 30, the number of rounds in first half will be 15.  
+If **pug play rounds cvar** is 30, the number of rounds in first half will be 15.  
 After this, the server will jump to half time state.
 
 ***
@@ -60,17 +60,25 @@ After this, the server will jump to half time state.
 Is executed when teams is close to switching sides.  
 After teams switch sides, the pug will determine if has the minimum number of player required to continue match.  
 If has less than required, the mod will wait the required enter in server to continue match.  
+During Half Time, server can enable Warm-up rounds until players enter in game to continue match.
 After this, the server will jump to next state.
 
 ***
 ### 6. Second Half
-
+LO3 is executed and match is now live again, until some team reach needed score to end match.  
+Or just play overtime if game has tied, also game can end tied, or also have a sudden death round to determine a winner.
 
 ***
 ### 7. Overtime
+Overtime consists in rounds to determine a winner, until rounds difference is reached, game play some rounds before teams switch sides.  
+When some team win more rounds than opposite, the match will end.
 
 ***
 ### End
+In this state the server is preparing the vote map session to advance to next map automatically.  
+With this players can see what is their scores, or exit the server.
 
 ***
 ### Voting Next Map
+When server reach this state, will start a vote map to players choose what will be next map to play.  
+The vote map begins only when the number of required players get reached to advanced to next map.
