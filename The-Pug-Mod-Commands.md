@@ -1,5 +1,5 @@
 ### 1. Player Commands
-The player can use some chat commands in game to execute actions, see the scores, status of match and more.
+The player can use some chat commands in game to execute actions, see the scores, status of match and more.  
 These commands can be used in some situations, and are:
 
 * .help  
@@ -39,6 +39,8 @@ Open main vote menu, the options are:
 
 ***
 ### 2. Admin Commands
+The Administrator of server can run some commands in chat to execute some actions, like kick, ban or force a player to be ready.  
+
 !ban  
 `<player> [minutes] - Permanent ban an player`
 
