@@ -39,26 +39,28 @@ Open main vote menu, the options are:
 
 ***
 ### 2. Admin Commands
-`!ban	`
+!ban	
 `<player> [minutes] - Permanent ban an player`
 
-`!forceready	`
+!forceready	
 `<Player> - Force a Player to ready up status.`
 
-`!help	`
+!help	
 `Show ADMIN commands.`
 
-`!kick	`
+!kick	
 `<player> [reason] - Kick a player`
 
-`!kill	`
+!kill	
 `<player> - Kill the target player`
 
-`!map	`
+!map	
 `<map> - Change the map`
 
-`!msg	`
-`<text> - Send a chat message to all players`
+Some actions will respect admin immunity flag.  
 
-`!rcon	`
-`<command> - Send a rcon command to server`
+!msg	
+<text> - Send a chat message to all players
+
+!rcon	
+<command> - Send a rcon command to server
