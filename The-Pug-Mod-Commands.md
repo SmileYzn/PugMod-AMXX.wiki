@@ -31,10 +31,10 @@ Will display HP of opposite team
 
 * .vote  
 Open main vote menu, the options are:  
-- Vote Kick: This will open a vote to kick the players of your team.  
-- Vote Map:  This will open a vote to change to other map.  
-- Vote Pause:  This will open a vote to pause the match for a time.  
-- Vote Surrender: This will open a vote to cancel match.  
+> Vote Kick: This will open a vote to kick the players of your team.  
+> Vote Map:  This will open a vote to change to other map.  
+> Vote Pause:  This will open a vote to pause the match for a time.  
+> Vote Surrender: This will open a vote to cancel match.  
 
 
 ***
