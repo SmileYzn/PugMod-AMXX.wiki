@@ -39,32 +39,26 @@ Open main vote menu, the options are:
 
 ***
 ### 2. Admin Commands
-!ban	
-<player> [minutes] - Permanent ban an player
+`!ban	`
+`<player> [minutes] - Permanent ban an player`
 
-!forceready	
-<Player> - Force a Player to ready up status.
+`!forceready	`
+`<Player> - Force a Player to ready up status.`
 
-!help	
-Show ADMIN commands.
+`!help	`
+`Show ADMIN commands.`
 
-!kick	
-<player> [reason] - Kick a player
+`!kick	`
+`<player> [reason] - Kick a player`
 
-!kill	
-<player> - Kill the target player
+`!kill	`
+`<player> - Kill the target player`
 
-!map	
-<map> - Change the map
+`!map	`
+`<map> - Change the map`
 
-!msg	
-<text> - Send a chat message to all players
+`!msg	`
+`<text> - Send a chat message to all players`
 
-!rcon	
-<command> - Send a rcon command to server
-
-!startpug	
-Force Pug Mod to start.
-
-!stoppug	
-Force Pug Mod to stop.
+`!rcon	`
+`<command> - Send a rcon command to server`
