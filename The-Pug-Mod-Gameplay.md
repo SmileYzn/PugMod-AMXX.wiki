@@ -18,6 +18,11 @@ The rules of warmup are:
 
 ***
 ### 2. Picking Teams Session
+When all players are ready the server starts a vote session for team assign methods that are
+
+* Captains Pick: The server choose two players to be captains of each team automatically: Terrorists and Counter-Terrorists
+That players will spawn into their teams, and start picking players for each team until reach minimum players required to start.
+
 
 ***
 ### LO3
