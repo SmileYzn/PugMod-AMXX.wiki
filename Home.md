@@ -1,4 +1,4 @@
-### Welcome to the PugMod wiki!
+### The CS Pug Mod
 
 _This page contains a lot of information about CS Pug Mod and it's features._
 
