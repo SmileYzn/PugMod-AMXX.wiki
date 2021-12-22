@@ -1,6 +1,6 @@
-### Modular, Extensible  
 Pug Mod has some plugins that execute separated functions in server. That allow administrators to customize the Pug Mod Gameplay and it's functions.  
 Or just create new plugins to help that users to manage the server.  
+Also have the default plugins that control whole Pug Mod, that is the engine of Pug Mod!
 
 Pug Mod have a complete API to help you to writing new plugins to include in final mod. The plugins are:
 
