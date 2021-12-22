@@ -1,5 +1,5 @@
 ### liblist.gam
-The liblist.gam is responsable by enable metamod into Half-Life engine. This file is already done to use with server.  
+The liblist.gam is responsible by enable metamod into Half-Life engine. This file is already done to use with server.  
 
 ### server.cfg  
 Server.cfg is a file that is executed when server starts or change map.  
