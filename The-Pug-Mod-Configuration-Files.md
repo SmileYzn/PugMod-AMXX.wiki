@@ -8,6 +8,6 @@ There you can change the server name, server rcon, server password, rates and al
 
 ### metamod
 There is the metamod-p addon. This runs AMX Mod X and its modules into Half-Life engine.
-It also have support to enable other metamod plugins than AMX Mod X. Feel free to enable other plugins that wont affect Pug Mod functionallity.
+It also have support to enable other metamod plugins than AMX Mod X. Feel free to enable other plugins that wont affect Pug Mod functionality.
 
 ###
