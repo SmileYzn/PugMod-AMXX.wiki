@@ -26,4 +26,16 @@ It also displays who is ready to play, or just a timer that will wait for teams 
 
 ### PugStats  
 This display the round stats, like damage done or received. A complete round summary in chat that players can use after death or round end. These commands can be used when freeze time is running to display the stats of last played round.  
-Stats also change the game name in server list to display the scores of teams, and can store current match scores at scoreboard of players.
+Stats also change the game name in server list to display the scores of teams, and can store current match scores at scoreboard of players.  
+
+### PugVote  
+It is used to allow players to use **.vote** menu to vote for:    
+
+* Kick a teammate player (Yes, only teammates can vote);
+* Vote for a change map;
+* Vote for pause current match (If match is live);
+* Vote for cancel current match (The opposite team will be winner in case of this vote pass);  
+
+### PugWarmup  
+It's used to make the warm-up rounds to have infinite money, block grenades and shield from buy menu and commands.  
+These items are allowed in a live match!   
