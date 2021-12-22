@@ -1,4 +1,4 @@
-### Other plugins and modules of AMX Mod X 
+### Plugins and Modules of AMX Mod X 
 
 Yes it is removed from pack! Why? Just for Pug Mod functionality.   
 
