@@ -1,0 +1,2 @@
+The AMX Mod X translation for plugins is stored at **addons/amxmodx/data/lang** folder, there also is the Pug Mod translation text files.  
+These files are text files that is need to be saved in UTF-8 encode.
