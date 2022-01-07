@@ -16,7 +16,6 @@ The Pug Mod has some console variables to control what mod does in some commands
 | pug_handle_time | 10.0 | Time to PUG change states |
 | pug_drop_ban_time | 15 | Minutes of ban players that leave from game in live |
 | pug_force_join_team | 1 | Force players join when connect to server |
-| pug_block_pick_team | 1 | Block players from choosing teams |
 | pug_ready_type | 1 | Ready system type (1 Ready System, 0 Timer Counter) |
 | pug_ready_timer | 60.0 | Time limit to start match |
 | pug_vote_map_enabled | 1 | Active vote map in pug (0 Disable, 1 Enable, 2 Random map) |
